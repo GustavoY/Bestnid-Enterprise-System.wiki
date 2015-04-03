@@ -6,4 +6,4 @@
 
 [Tercera Entrevista](https://github.com/GustavoY/Bestnid-Enterprise-System/blob/master/Entrevista_3.pdf)
 
- Especificacion de Requerimientos de Software (SRS)
+[Especificación de Requerimientos de Software](https://github.com/GustavoY/Bestnid-Enterprise-System/blob/master/Std_830_-_2015.pdf)
