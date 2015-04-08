@@ -34,8 +34,8 @@
  Se "organizan" las respuestas obtenidas por los clientes en la segunda entrevista, analizando las respuestas
  de la entrevista y planteándose algunas preguntas para la próxima entrevista 
  
-**Lunes 30 de Marzo hh:mm Entrevista Online**
-> Se realiza....
+**Lunes 30 de Marzo 15:00  Entrevista Online**
+> Se manda mail a los clientes para terminar de definir los requerimientos propuestos.
 
 **Miercoles 1 de Abril 12:30pm Biblioteca Facultad de informática**
 
