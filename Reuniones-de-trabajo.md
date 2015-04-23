@@ -37,8 +37,14 @@
 **Lunes 30 de Marzo 15:00  Entrevista Online**
 > Se manda mail a los clientes para terminar de definir los requerimientos propuestos.
 
-**Miercoles 1 de Abril 12:30pm Biblioteca Facultad de informática**
+**Miércoles 1 de Abril 12:30pm Biblioteca Facultad de informática**
 
 > Reunión entre los integrantes del grupo. 
  Se presenta los avances de cada integrante con respecto a las tareas que se les fue dado,
  definiéndose los últimos detalles de la documentación
+
+**Miércoles 8 de Abril 12pm Biblioteca Facultad de informática**
+**Viernes 10 de Abril 12:30pm Biblioteca Facultad de informática**
+**Miércoles 15 de Abril 12pm Biblioteca Facultad de informática**
+**Viernes 17 de Abril 12:30pm Biblioteca Facultad de informática**
+**Miércoles 22 de Abril 12pm Biblioteca Facultad de informática**
