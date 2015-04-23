@@ -43,8 +43,6 @@
  Se presenta los avances de cada integrante con respecto a las tareas que se les fue dado,
  definiéndose los últimos detalles de la documentación
 
-
-
 **Viernes 10 de Abril 12:30pm Biblioteca Facultad de informática**
 
 > Reunión entre los integrantes del grupo.
@@ -52,9 +50,20 @@
 
 **Miércoles 15 de Abril 12pm Biblioteca Facultad de informática**
 > Reunión entre los integrantes del grupo.
- Se presenta el avance y las dudas generadas al realizar la tarea asignada de cada integrante.
+ Se presenta el avance y las dudas generadas al realizar la tarea asignada de cada integrante. Se termina
+ de armar las historias de usuario y se corrigen algunos detalles de las entrevistas
 
 **Viernes 17 de Abril 12:30pm Biblioteca Facultad de informática**
 > Reunión entre integrantes del grupo.
+ Se re asigna algunas tareas entre los integrantes para tener otra vista de la solución. Se genera un 
+ diagrama de entidad relación(DER) preliminar
 
-**Miércoles 22 de Abril 12pm Biblioteca Facultad de informática**
+**Lunes 21 de Abril 13pm Biblioteca Facultad de informática** 
+> Reunión entre integrantes del grupo.
+ Se definen los últimos detalles de la entrega, se vuelve a generar un DER. Se realiza una revisión de lo 
+ realizado hasta ahora, para poder corregir posibles errores no vistos anteriormente
+ 
+**Jueves 23 de Abril 16pm Online**
+> Reunión online entre los integrantes del grupo.
+ Se organiza los documentos a entregar y revisan los últimos detalles "para poder ya subirlos a la wiki"
+ 
