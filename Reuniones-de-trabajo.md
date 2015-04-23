@@ -43,8 +43,18 @@
  Se presenta los avances de cada integrante con respecto a las tareas que se les fue dado,
  definiéndose los últimos detalles de la documentación
 
-**Miércoles 8 de Abril 12pm Biblioteca Facultad de informática**
+
+
 **Viernes 10 de Abril 12:30pm Biblioteca Facultad de informática**
+
+> Reunión entre los integrantes del grupo.
+ Se escoge como nuevo ScrumMaster a Gustavo Yachi, se asignan las tareas que realizara cada integrante.
+
 **Miércoles 15 de Abril 12pm Biblioteca Facultad de informática**
+> Reunión entre los integrantes del grupo.
+ Se presenta el avance y las dudas generadas al realizar la tarea asignada de cada integrante.
+
 **Viernes 17 de Abril 12:30pm Biblioteca Facultad de informática**
+> Reunión entre integrantes del grupo.
+
 **Miércoles 22 de Abril 12pm Biblioteca Facultad de informática**
