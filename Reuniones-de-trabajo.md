@@ -66,4 +66,13 @@
 **Jueves 23 de Abril 16pm Online**
 > Reunión online entre los integrantes del grupo.
  Se organiza los documentos a entregar y revisan los últimos detalles "para poder ya subirlos a la wiki"
+
+**Viernes 24 de Abril 13pm Biblioteca Facultad de informática**
+> Reunión entre los integrantes del grupo.
+ Se realiza la división de tareas para la siguiente entrega del Plan de Gestión de Proyecto. Se corrigen errores
+de la entrega anterior.
+
+**Lunes 4 de Mayo 13pm Biblioteca Facultad de informática**
+> Reunión entre integrantes del grupo.
+ Se definen los últimos detalles para la entrega del plan de gestión de proyecto
  
