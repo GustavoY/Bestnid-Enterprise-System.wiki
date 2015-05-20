@@ -76,3 +76,18 @@ de la entrega anterior.
 > Reunión entre integrantes del grupo.
  Se definen los últimos detalles para la entrega del plan de gestión de proyecto
  
+**Viernes 8 de Mayo 13pm Biblioteca Facultad de informática**
+>Reunión entre integrantes del grupo.
+ En esta reunión se realiza la asignación de tareas que cada integrante realizara.
+ Se avanza en el desarrollo del Plan de riesgos, haciendo brainstorming sobre los posibles
+ riesgos que puedan afectar al proyecto.
+
+**Jueves 14 de Mayo 17:30 Biblioteca Facultad de informática**
+>Reunión entre integrantes del grupo.
+ Se muestra lo avanzado por cada uno de los integrantes, listando las dudas encontradas.
+ Completando un borrador del Plan de riesgos y el Diseño de interfaz.
+
+**Viernes 15 de Mayo 13pm Biblioteca Facultad de informática**
+
+**Martes 20 de Mayo 11am Biblioteca Facultad de informática**
+ 
